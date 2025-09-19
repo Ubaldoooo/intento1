@@ -1,0 +1,303 @@
+/* --- Variables y Estilos Globales --- */
+:root {
+    --color-primario: #005A9C; /* Azul oscuro */
+    --color-secundario: #00A9E0; /* Azul claro */
+    --color-acento: #FFC425; /* Amarillo/Dorado */
+    --color-texto: #333;
+    --color-fondo: #f4f8fa;
+    --fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+}
+
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+
+body {
+    font-family: var(--fuente-principal);
+    margin: 0;
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 60px 0;
+}
+
+h1, h2, h3 {
+    color: var(--color-primario);
+    margin-top: 0;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 40px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-secundario);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--color-acento);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* --- Header y Navegación --- */
+header {
+    background-color: #fff;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--color-primario);
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+/* --- Hero Section --- */
+.hero {
+    background: linear-gradient(rgba(0, 90, 156, 0.7), rgba(0, 90, 156, 0.7)), url('https://placehold.co/1920x1080/003366/white?text=Colegio+El+Futuro');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+    padding: 100px 0;
+}
+
+.hero h2 {
+    color: #fff;
+    font-size: 3em;
+}
+
+.hero p {
+    font-size: 1.2em;
+    max-width: 600px;
+    margin: 10px auto 20px;
+}
+
+.frase-motivacional {
+    font-style: italic;
+    color: var(--color-acento);
+    background-color: rgba(0,0,0,0.2);
+    padding: 15px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+#academias .frase-motivacional {
+    color: var(--color-texto);
+    background-color: transparent;
+    text-align: center;
+    display: block;
+    margin-top: 40px;
+}
+
+/* --- Sección "Nosotros" --- */
+.nosotros-content {
+    display: flex;
+    gap: 30px;
+    text-align: center;
+}
+
+.nosotros-item {
+    flex: 1;
+}
+
+.nosotros-item ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* --- Sección "Academias" (Galería) --- */
+#academias {
+    background-color: #fff;
+}
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.galeria-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.galeria-item img {
+    transition: transform 0.4s ease;
+}
+
+.galeria-item:hover img {
+    transform: scale(1.1);
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0, 90, 156, 0.9), transparent);
+    color: white;
+    padding: 40px 20px 20px;
+    text-align: center;
+}
+
+.overlay h3 {
+    color: white;
+    margin: 0;
+    font-size: 1.5em;
+}
+
+/* --- Sección "Noticias" --- */
+.noticias-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.noticia-card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.noticia-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.noticia-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.noticia-content {
+    padding: 20px;
+}
+
+.noticia-content h3 {
+    margin-bottom: 10px;
+}
+
+.noticia-content .fecha {
+    font-size: 0.9em;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+/* --- Contacto y Footer --- */
+#contacto {
+    background-color: var(--color-primario);
+    color: #fff;
+    text-align: center;
+}
+
+#contacto h2 {
+    color: #fff;
+}
+
+#contacto a {
+    color: var(--color-acento);
+    font-weight: bold;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.redes-sociales a {
+    color: #fff;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.redes-sociales a:hover {
+    color: var(--color-acento);
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    h2 {
+        font-size: 2em;
+    }
+
+    header .container, footer .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .hero {
+        padding: 60px 0;
+    }
+
+    .hero h2 {
+        font-size: 2.5em;
+    }
+
+    .nosotros-content {
+        flex-direction: column;
+    }
+}

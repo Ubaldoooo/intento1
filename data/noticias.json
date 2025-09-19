@@ -1,0 +1,20 @@
+[
+  {
+    "titulo": "Feria de Ciencias 2024: Un Éxito Total",
+    "fecha": "2024-05-15",
+    "descripcion": "Nuestros estudiantes demostraron su ingenio y creatividad en la feria de ciencias anual, presentando proyectos innovadores.",
+    "imagen": "https://placehold.co/600x400/005A9C/white?text=Feria+de+Ciencias"
+  },
+  {
+    "titulo": "Nuestro Equipo de Baloncesto Gana el Campeonato Interescolar",
+    "fecha": "2024-04-28",
+    "descripcion": "Con un desempeño extraordinario, el equipo de baloncesto 'Los Halcones' se coronó campeón del torneo regional.",
+    "imagen": "https://placehold.co/600x400/FFC425/black?text=Baloncesto"
+  },
+  {
+    "titulo": "Jornada de Reforestación en el Parque de la Ciudad",
+    "fecha": "2024-04-22",
+    "descripcion": "En el Día de la Tierra, nuestros alumnos participaron en una jornada de reforestación, reafirmando nuestro compromiso con el medio ambiente.",
+    "imagen": "https://placehold.co/600x400/4CAF50/white?text=Reforestación"
+  }
+]
